@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskMaster</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo"> Taskify</div>
+    <!-- Deleted Icon in header -->
+    <div class="deleted-icon" id="deleted-icon">🗑️</div>
+  </header>
+
+  <!-- Screens -->
+  <main>
+    <!-- Add Task Screen (Main Screen) -->
+    <section id="add-task-screen" class="screen active">
+      <h2>Add a New Task</h2>
+      <p>Let's get this done!</p>
+      <input type="text" id="task-input" placeholder="e.g., Doodle a masterpiece...">
+      <button id="save-task-btn">Save Task</button>
+
+      <!-- Task List (shown below input) -->
+      <div class="task-list" id="task-list"></div>
+    </section>
+
+    <!-- Deleted Tasks Screen -->
+   <section id="deleted-tasks-screen" class="screen">
+  <h2>Deleted Tasks</h2>
+  <div class="task-list" id="deleted-list"></div>
+  <button id="back-btn">⬅ Back</button>
+</section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
